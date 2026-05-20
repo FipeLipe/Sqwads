@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sQWADS — Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="ring"></div>
+<div class="bg-grid"></div>
+<div class="glow-orb glow-orb-1"></div>
+<div class="glow-orb glow-orb-2"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="sqwads.html" class="nav-logo" data-text="sQWADS">sQWADS</a>
+  <a href="sqwads.html" class="nav-back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    VOLTAR
+  </a>
+</nav>
+
+<!-- MAIN -->
+<main>
+  <div class="login-wrapper">
+
+    <!-- Header -->
+    <div class="login-header">
+      <div class="login-eyebrow">ACESSO</div>
+      <h1 class="login-title">Encontre seus <em>sQWADS</em></h1>
+      <p class="login-sub"><span class="status-dot"></span>Servidores online — matchmaking ativo</p>
+    </div>
+
+    <!-- Card -->
+    <div class="login-card">
+
+      <!-- Social Buttons -->
+      <div class="social-btns">
+        <button class="social-btn google" onclick="handleSocial('Google')">
+          <!-- Google Icon -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+          Google
+        </button>
+        <button class="social-btn facebook" onclick="handleSocial('Facebook')">
+          <!-- Facebook Icon -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="#1877F2"/>
+          </svg>
+          Facebook
+        </button>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider">
+        <div class="divider-line"></div>
+        <span class="divider-text">ou use seu email</span>
+        <div class="divider-line"></div>
+      </div>
+
+      <!-- Form -->
+      <form id="loginForm" onsubmit="handleLogin(event)" novalidate>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email</label>
+          <div class="input-wrapper">
+            <span class="input-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+            </span>
+            <input
+              class="form-input" type="email" id="email"
+              placeholder="seu@email.com" autocomplete="email"
+            >
+            <div class="glitch-bar"></div>
+          </div>
+          <div class="form-error" id="emailError">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Email inválido
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="password">Senha</label>
+          <div class="input-wrapper">
+            <span class="input-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <input
+              class="form-input" type="password" id="password"
+              placeholder="••••••••" autocomplete="current-password"
+            >
+            <button type="button" class="pass-toggle" id="passToggle" aria-label="Mostrar senha" onclick="togglePass()">
+              <svg id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <div class="glitch-bar"></div>
+          </div>
+          <div class="form-error" id="passError">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Senha muito curta
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">
+          <span class="btn-text">ENTRAR NO SQUAD</span>
+          <div class="btn-spinner"></div>
+        </button>
+
+      </form>
+
+      <!-- Extras -->
+      <div class="extras">
+        <a href="#" class="forgot-link" onclick="handleForgot(event)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          ESQUECI MINHA SENHA
+        </a>
+      </div>
+
+    </div>
+    <!-- /card -->
+
+    <!-- Register -->
+    <div class="register-prompt">
+      <p>Novo por aqui? <a href="#" class="register-link">CRIAR CONTA GRÁTIS</a></p>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <p>©2026 · <span>sQWADS</span> · Seus dados estão seguros</p>
+</footer>
+
+<script>
+  // Cursor
+  const cur = document.getElementById('cursor');
+  const rng = document.getElementById('ring');
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove', e=>{ mx=e.clientX; my=e.clientY; });
+  (function anim(){
+    cur.style.left=mx+'px'; cur.style.top=my+'px';
+    rx+=(mx-rx)*.12; ry+=(my-ry)*.12;
+    rng.style.left=rx+'px'; rng.style.top=ry+'px';
+    requestAnimationFrame(anim);
+  })();
+  document.querySelectorAll('a,button,.q-tile').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{
+      cur.style.width='24px'; cur.style.height='24px';
+      rng.style.width='50px'; rng.style.height='50px';
+      rng.style.borderColor='var(--neon-pink)';
+    });
+    el.addEventListener('mouseleave',()=>{
+      cur.style.width='16px'; cur.style.height='16px';
+      rng.style.width='36px'; rng.style.height='36px';
+      rng.style.borderColor='var(--neon-cyan)';
+    });
+  });
+
+  // Password toggle
+  let passVisible = false;
+  function togglePass(){
+    passVisible = !passVisible;
+    const inp = document.getElementById('password');
+    const ico = document.getElementById('eyeIcon');
+    inp.type = passVisible ? 'text' : 'password';
+    ico.innerHTML = passVisible
+      ? '<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/>'
+      : '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>';
+  }
+
+  // Form validation
+  function validate(){
+    let ok = true;
+    const email = document.getElementById('email').value.trim();
+    const pass = document.getElementById('password').value;
+    const emailErr = document.getElementById('emailError');
+    const passErr = document.getElementById('passError');
+
+    emailErr.classList.remove('visible');
+    passErr.classList.remove('visible');
+
+    if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      emailErr.classList.add('visible');
+      ok = false;
+    }
+    if(pass.length < 6){
+      passErr.classList.add('visible');
+      ok = false;
+    }
+    return ok;
+  }
+
+  // Submit
+  function handleLogin(e){
+    e.preventDefault();
+    if(!validate()) return;
+    const btn = document.getElementById('submitBtn');
+    btn.classList.add('loading');
+    setTimeout(()=>{
+      btn.classList.remove('loading');
+      btn.style.background = '#2ecc71';
+      btn.style.boxShadow = '0 0 25px #2ecc71, 0 0 50px rgba(46,204,113,0.3)';
+      btn.querySelector('.btn-text').textContent = '✓ BEM-VINDO DE VOLTA';
+    }, 1800);
+  }
+
+  // Social
+  function handleSocial(provider){
+    const btns = document.querySelectorAll('.social-btn');
+    btns.forEach(b=>{ b.style.opacity='0.4'; b.style.pointerEvents='none'; });
+    alert('Redirecionando para ' + provider + '...');
+    btns.forEach(b=>{ b.style.opacity=''; b.style.pointerEvents=''; });
+  }
+
+  // Forgot
+  function handleForgot(e){
+    e.preventDefault();
+    const email = document.getElementById('email').value.trim();
+    if(email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      alert('📧 Link de recuperação enviado para: ' + email);
+    } else {
+      document.getElementById('email').focus();
+      document.getElementById('emailError').classList.add('visible');
+      document.getElementById('emailError').querySelector('svg').nextSibling.textContent = ' Digite seu email primeiro';
+    }
+  }
+
+  // Input glitch pulse on focus
+  document.querySelectorAll('.form-input').forEach(inp=>{
+    inp.addEventListener('focus', ()=>{
+      inp.style.animation='none';
+      setTimeout(()=>inp.style.animation='', 50);
+    });
+  });
+</script>
+</body>
+</html>

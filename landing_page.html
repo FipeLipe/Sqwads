@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sQWADS</title>
+<link rel="stylesheet" href="landing_page.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap">
+
+<!-- NAV -->  
+<nav>
+  <a href="#" class="nav-logo glitch" data-text="sQWADS">sQWADS</a>
+  <div class="nav-links" id="navLinks">
+    <a href="#categories">Jogos</a>
+    <a href="#how">Como Funciona</a>
+    <a href="#about">Sobre</a>
+    <a href="#contact">Contato</a>
+    <a href="../Login/login.html" class="btn-nav" target="_blank">LOGIN</a>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+
+  <div class="hero-content reveal">
+    <div class="hero-eyebrow">PLATAFORMA DE MATCHMAKING</div>
+    <h1 class="hero-title">
+      encontre seus<br>
+      <span class="glitch" data-text="sQWADS">sQWADS</span>
+    </h1>
+    <p class="hero-desc">
+      Nascida após uma derrota <strong>evitável</strong> em Overwatch, a ideia partiu da principal reclamação de todos os jogos competitivos: <strong>péssimo algoritmo de matchmaking</strong>.
+    </p>
+    <div class="hero-actions">
+      <a href="../Login/login.html" class="btn-primary" target="_blank">ENCONTRAR SQUAD</a>
+      <a href="#how" class="btn-secondary">COMO FUNCIONA</a>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal reveal-delay-2">
+    <div class="hero-card-stack">
+      <div class="player-card">
+        <div class="card-rank">◈ PLATINA III</div>
+        <div class="card-avatar">🎮</div>
+        <div class="card-name">NightShade_</div>
+        <div class="card-game">Overwatch 2</div>
+        <div class="card-stats">
+          <div class="stat-box"><div class="stat-label">KDA</div><div class="stat-value">3.8</div></div>
+          <div class="stat-box"><div class="stat-label">WIN%</div><div class="stat-value">58%</div></div>
+        </div>
+        <button class="card-match-btn">+ ADD SQUAD</button>
+      </div>
+      <div class="player-card">
+        <div class="card-rank">◈ DIAMANTE I</div>
+        <div class="card-avatar">⚡</div>
+        <div class="card-name">VoltX99</div>
+        <div class="card-game">Valorant</div>
+        <div class="card-stats">
+          <div class="stat-box"><div class="stat-label">KDA</div><div class="stat-value">5.2</div></div>
+          <div class="stat-box"><div class="stat-label">WIN%</div><div class="stat-value">63%</div></div>
+        </div>
+        <button class="card-match-btn">+ ADD SQUAD</button>
+      </div>
+      <div class="player-card">
+        <div class="card-rank">◈ MESTRE</div>
+        <div class="card-avatar">🔥</div>
+        <div class="card-name">phr_ased</div>
+        <div class="card-game">League of Legends</div>
+        <div class="card-stats">
+          <div class="stat-box"><div class="stat-label">KDA</div><div class="stat-value">7.1</div></div>
+          <div class="stat-box"><div class="stat-label">WIN%</div><div class="stat-value">71%</div></div>
+        </div>
+        <button class="card-match-btn">+ ADD SQUAD</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item reveal">
+    <span class="stat-num count-up" data-target="14280">0</span>
+    <span class="stat-label-bar">JOGADORES ATIVOS</span>
+  </div>
+  <div class="stat-item reveal reveal-delay-1">
+    <span class="stat-num count-up" data-target="3841">0</span>
+    <span class="stat-label-bar">SQUADS FORMADOS</span>
+  </div>
+  <div class="stat-item reveal reveal-delay-2">
+    <span class="stat-num count-up" data-target="12">0</span>
+    <span class="stat-label-bar">JOGOS SUPORTADOS</span>
+  </div>
+  <div class="stat-item reveal reveal-delay-3">
+    <span class="stat-num count-up" data-target="98">0</span>
+    <span class="stat-label-bar">% SATISFAÇÃO</span>
+  </div>
+</div>
+
+<!-- JOIN -->
+<section id="join">
+  <div class="join-grid reveal">
+    <div class="join-text">
+      Os maiores prós da Terra não precisam estar sempre no time adversário. <em>Sem algoritmos injustos</em>, sem matchmaking aleatório.
+    </div>
+    <div class="join-divider">
+      <div class="join-icon"><span>✦</span></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:1rem;">
+      <div class="join-text" style="text-align:right;">
+        E sua família não precisa acordar de madrugada com sua <em>décima derrota seguida</em>.
+      </div>
+      <div style="text-align:right;">
+        <a href="../Login/login.html" class="btn-primary" style="clip-path:polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);" target="_blank">ENTRAR NO sQWADS</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="section-header reveal">
+    <span class="section-tag">// MATCHMAKING</span>
+    <h2 class="section-title">Categorias de <em>Matchmaking</em></h2>
+    <p class="section-subtitle">Encontre jogadores no mesmo nível em seus jogos favoritos</p>
+  </div>
+  <div class="games-grid">
+    <div class="game-card reveal">
+      <div class="game-icon">🎯</div>
+      <div class="game-name">Valorant</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">4.2K</div>
+    </div>
+    <div class="game-card reveal reveal-delay-1">
+      <div class="game-icon">⚔️</div>
+      <div class="game-name">League of Legends</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">6.8K</div>
+    </div>
+    <div class="game-card reveal reveal-delay-2">
+      <div class="game-icon">🔫</div>
+      <div class="game-name">Overwatch 2</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">2.1K</div>
+    </div>
+    <div class="game-card reveal reveal-delay-3">
+      <div class="game-icon">🏆</div>
+      <div class="game-name">CS2</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">5.3K</div>
+    </div>
+    <div class="game-card reveal">
+      <div class="game-icon">🃏</div>
+      <div class="game-name">Teamfight Tactics</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">1.4K</div>
+    </div>
+    <div class="game-card reveal reveal-delay-1">
+      <div class="game-icon">🌀</div>
+      <div class="game-name">Apex Legends</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">3.7K</div>
+    </div>
+    <div class="game-card reveal reveal-delay-2">
+      <div class="game-icon">🕹️</div>
+      <div class="game-name">Rocket League</div>
+      <div class="game-online"><span class="dot"></span> ONLINE AGORA</div>
+      <div class="game-players">1.9K</div>
+    </div>
+    <div class="game-card reveal reveal-delay-3" style="display:flex; align-items:center; justify-content:center; border-style:dashed; flex-direction:column; gap:0.5rem; text-align:center;">
+      <div style="font-size:2rem; color:var(--text-dim);">+</div>
+      <div class="game-name" style="color:var(--text-dim);">Todos os Jogos</div>
+      <div style="font-family:'Share Tech Mono',monospace; font-size:0.7rem; color:var(--text-dim);">SUGERIR JOGO</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="section-header reveal">
+    <span class="section-tag">// PROCESSO</span>
+    <h2 class="section-title">Como o <em>sQWADS</em> Funciona</h2>
+    <p class="section-subtitle">Três passos para nunca mais sofrer com o matchmaking</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal">
+      <div class="step-num">01</div>
+      <span class="step-icon">👤</span>
+      <h3 class="step-title">CRIE SEU PERFIL</h3>
+      <p class="step-desc">Conecte suas contas de jogo, defina seus horários preferidos e selecione seu estilo de jogo. Sem burocracia.</p>
+      <div class="terminal-block" style="margin-top:1rem;">
+        <span class="terminal-line"><span class="prompt">$ </span><span class="cmd">sqwads init --player</span></span>
+        <span class="terminal-line"><span class="result">✓ Perfil criado com sucesso</span></span>
+      </div>
+    </div>
+    <div class="step reveal reveal-delay-1">
+      <div class="step-num">02</div>
+      <span class="step-icon">🔍</span>
+      <h3 class="step-title">ENCONTRE SEU SQUAD</h3>
+      <p class="step-desc">Nosso algoritmo analisa elo, estilo de jogo, horários e personalidade para te conectar com players compatíveis.</p>
+      <div class="terminal-block" style="margin-top:1rem;">
+        <span class="terminal-line"><span class="prompt">$ </span><span class="cmd">sqwads match --game valorant</span></span>
+        <span class="terminal-line"><span class="result">✓ 3 players encontrados</span></span>
+      </div>
+    </div>
+    <div class="step reveal reveal-delay-2">
+      <div class="step-num">03</div>
+      <span class="step-icon">🎮</span>
+      <h3 class="step-title">JOGUE E VENÇA</h3>
+      <p class="step-desc">Comunique-se, forme seu squad fixo e escale o ranking sem depender do matchmaking aleatório dos jogos.</p>
+      <div class="terminal-block" style="margin-top:1rem;">
+        <span class="terminal-line"><span class="prompt">$ </span><span class="cmd">sqwads queue --ranked</span></span>
+        <span class="terminal-line"><span class="result">✓ VICTORY ROYALE</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-tag">// QUEM SOMOS</span>
+    <h2 class="section-title">O <em>Projeto</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-card reveal">
+      <h3>_Devs</h3>
+      <p>Duas pessoas em elos baixos, muita raiva e noites viradas à base de energético.</p>
+      <p>Assim que a ideia nasceu não sabíamos nada de programação, design ou marketing, mas decidimos não parar até o sQWADS ser algo.</p>
+      <div class="terminal-block">
+        <span class="terminal-line"><span class="prompt">$ </span><span class="cmd">whoami</span></span>
+        <span class="terminal-line"><span class="result">two_angry_gamers@sqwads</span></span>
+        <span class="terminal-line"><span class="prompt">$ </span><span class="cmd">skills --list</span></span>
+        <span class="terminal-line"><span class="err">→ determinação: MAX</span></span>
+        <span class="terminal-line"><span class="result">→ raiva_do_matchmaking: INFINITA</span></span>
+      </div>
+    </div>
+    <div class="about-card reveal reveal-delay-1">
+      <h3>_Objetivo</h3>
+      <p>O sQWADS visa um futuro onde o relacionamento entre gamers seja menos burocrático e você não precise de pactos com entidades suspeitas para ter amigos do mesmo ranking.</p>
+      <p>Acreditamos que o problema não é você — é o algoritmo. E viemos corrigir isso.</p>
+      <div style="margin-top:1.5rem; padding:1rem; border:1px solid rgba(0,255,231,0.15); background:rgba(0,255,231,0.03);">
+        <div style="font-family:'Orbitron',monospace; font-size:0.7rem; letter-spacing:3px; color:var(--neon-cyan); margin-bottom:0.5rem;">MANIFESTO</div>
+        <p style="font-family:'Share Tech Mono',monospace; font-size:0.8rem; color:var(--text-dim); line-height:2; margin:0;">"Bons jogadores merecem bons teammates. Simples assim."<span class="terminal-cursor"></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand reveal">
+      <span class="logo glitch" data-text="sQWADS">sQWADS</span>
+      <p>A plataforma de matchmaking feita por gamers frustrados, para gamers frustrados.</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon" title="Discord">💬</a>
+        <a href="#" class="social-icon" title="Instagram">📸</a>
+        <a href="#" class="social-icon" title="Email">✉️</a>
+        <a href="#" class="social-icon" title="GitHub">🐙</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;" class="reveal reveal-delay-1">
+      <div class="qwads-logo">
+        <div class="q-tile">Q</div>
+        <div class="q-tile">W</div>
+        <div class="q-tile">A</div>
+        <div class="q-tile">D</div>
+      </div>
+      <div class="footer-contribute">
+        <div class="feedback-label">AJUDE O PROJETO</div>
+        <div class="feedback-btns">
+          <button class="feedback-btn">👍 BOM</button>
+          <button class="feedback-btn">👎 RUIM</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;" class="reveal reveal-delay-2">
+      <div class="footer-links-col">
+        <h4>Contatos</h4>
+        <a href="#">Instagram</a>
+        <a href="#">GitHub</a>
+        <a href="#">Discord</a>
+        <a href="#">Email</a>
+      </div>
+      <div class="footer-links-col">
+        <h4>Políticas</h4>
+        <a href="#">Termos</a>
+        <a href="#">Privacidade</a>
+        <a href="#">Sobre</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>©2026 · <span>sQWADS</span> · Todos os direitos reservados</p>
+    <p style="font-family:'Share Tech Mono',monospace; font-size:0.7rem; letter-spacing:2px; color:var(--text-dim);">
+      VERSÃO <span style="color:var(--neon-cyan);">0.1.0-beta</span> · FEITO COM ☕ E 💀
+    </p>
+  </div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+</footer>
+
+<script>
+  // Custom cursor
+  
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  function animCursor() {
+    cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+    rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+    requestAnimationFrame(animCursor);
+  }
+  animCursor();
+  document.querySelectorAll('a,button,.game-card,.player-card,.social-icon').forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursor.style.width = '24px'; cursor.style.height = '24px';
+      ring.style.width = '50px'; ring.style.height = '50px';
+      ring.style.borderColor = 'var(--neon-pink)';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursor.style.width = '16px'; cursor.style.height = '16px';
+      ring.style.width = '36px'; ring.style.height = '36px';
+      ring.style.borderColor = 'var(--neon-cyan)';
+    });
+  });
+
+  // Nav toggle
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Count up
+  function countUp(el) {
+    const target = parseInt(el.dataset.target);
+    let current = 0;
+    const step = target / 80;
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) { current = target; clearInterval(timer); }
+      el.textContent = Math.floor(current).toLocaleString('pt-BR');
+    }, 20);
+  }
+  const countObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { countUp(e.target); countObserver.unobserve(e.target); }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.count-up').forEach(el => countObserver.observe(el));
+
+  // Feedback buttons
+  document.querySelectorAll('.feedback-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.style.borderColor = 'var(--neon-cyan)';
+      btn.style.color = 'var(--neon-cyan)';
+      btn.textContent = '✓ OBRIGADO!';
+    });
+  });
+
+  // Glitch random trigger
+  setInterval(() => {
+    document.querySelectorAll('.glitch').forEach(el => {
+      el.style.animation = 'none';
+      setTimeout(() => el.style.animation = '', 50);
+    });
+  }, 5000);
+</script>
+</body>
+</html>
